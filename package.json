@@ -1,0 +1,27 @@
+{
+  "name": "whatsapp-agent-mvp",
+  "private": true,
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "setup": "pnpm install",
+    "dev": "concurrently -k -n dashboard,engine -c blue,green \"pnpm --filter @mvp/dashboard dev\" \"pnpm --filter @mvp/engine start:dev\"",
+    "dev:dashboard": "pnpm --filter @mvp/dashboard dev",
+    "dev:engine": "pnpm --filter @mvp/engine start:dev",
+    "build": "pnpm -r --if-present build",
+    "lint": "pnpm -r --if-present lint",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "eslint": "^8.57.1",
+    "@typescript-eslint/eslint-plugin": "^8.19.1",
+    "@typescript-eslint/parser": "^8.19.1",
+    "prettier": "^3.4.2",
+    "prettier-eslint": "^16.3.0",
+    "typescript": "^5.7.3"
+  }
+}
