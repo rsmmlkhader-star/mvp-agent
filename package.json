@@ -12,8 +12,11 @@
     "dev:engine": "pnpm --filter @mvp/engine start:dev",
     "build": "pnpm -r --if-present build",
     "lint": "pnpm -r --if-present lint",
+    "test": "pnpm --filter @mvp/engine test",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "db:generate": "pnpm --filter @mvp/engine db:generate",
+    "db:migrate": "pnpm --filter @mvp/engine db:migrate"
   },
   "devDependencies": {
     "concurrently": "^9.1.2",
