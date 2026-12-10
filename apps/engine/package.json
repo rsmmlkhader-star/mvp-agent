@@ -7,7 +7,7 @@
     "start": "node dist/main.js",
     "start:dev": "nest start --watch",
     "lint": "eslint .",
-    "test": "jest --runInBand",
+    "test": "jest --config jest.config.json --runInBand",
     "db:generate": "prisma generate",
     "db:migrate": "prisma migrate dev"
   },
